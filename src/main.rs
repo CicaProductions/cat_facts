@@ -8,7 +8,7 @@ struct CatFact {
 // converts to asyncronous
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let facts: CatFact= reqwest::get("https://meowfacts.herokuapp.com/?count=30")
+    let facts: CatFact= reqwest::get("https://meowfacts.herokuapp.com/")
             .await?
             .json()
             .await?;
